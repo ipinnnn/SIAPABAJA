@@ -25,11 +25,11 @@
   // dummy frontend (nanti backend tinggal ganti)
   // TOP SUMMARY (sesuai gambar)
   $summary = [
-    ["label"=>"Total Arsip", "value"=>7, "accent"=>"navy", "icon"=>"bi-file-earmark-text"],
-    ["label"=>"Arsip Publik", "value"=>5, "accent"=>"yellow", "icon"=>"bi-eye"],
-    ["label"=>"Arsip Private", "value"=>2, "accent"=>"gray", "icon"=>"bi-eye-slash"],
-    ["label"=>"Total Paket Pengadaan", "value"=>7, "accent"=>"navy", "icon"=>"bi-file-earmark-text", "sub"=>"Paket Pengadaan Barang dan Jasa"],
-    ["label"=>"Total Nilai Pengadaan", "value"=>"Rp 1.200.000.000", "accent"=>"yellow", "icon"=>"bi-buildings", "sub"=>"Nilai Kontrak Pengadaan"],
+    ["label"=>"Total Arsip", "value"=>2318, "accent"=>"navy", "icon"=>"bi-file-earmark-text"],
+    ["label"=>"Arsip Publik", "value"=>2112, "accent"=>"yellow", "icon"=>"bi-eye"],
+    ["label"=>"Arsip Private", "value"=>2206, "accent"=>"gray", "icon"=>"bi-eye-slash"],
+    ["label"=>"Total Paket Pengadaan", "value"=>2318, "accent"=>"navy", "icon"=>"bi-file-earmark-text", "sub"=>"Paket Pengadaan Barang dan Jasa"],
+    ["label"=>"Total Nilai Pengadaan", "value"=>"Rp 1.200.000.000.000", "accent"=>"yellow", "icon"=>"bi-buildings", "sub"=>"Nilai Kontrak Pengadaan"],
   ];
 
   // ✅ card informasi Total Unit Kerja
